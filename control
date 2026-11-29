@@ -1,0 +1,8 @@
+Package: com.ngduong.videostartool
+Name: Painuzz
+Version: 5.0.3
+Architecture: iphoneos-arm
+Description: Video Star tool - nhap QR hang loat nhanh, tu thay anh, lich su code QR, 120/144 fps
+Maintainer: ngduong
+Author: ngduong
+Section: Tweaks
